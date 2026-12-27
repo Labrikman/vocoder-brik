@@ -8,7 +8,7 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react(), tailwindcss()],
-  base: '/Vocoder-brik/',
+  base: '/vocoder-brik/',
 })
 
 
